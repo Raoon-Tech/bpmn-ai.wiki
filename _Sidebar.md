@@ -1,17 +1,14 @@
-# Wiki Navigation
+**BPMN-AI Engine**
 
-## English
-- [Home](./Home)
-- [Architecture](./Architecture)
-- [BPMN Elements](./BPMN-Elements)
-- [AI Integration](./AI-Integration)
-- [API Reference](./API-Reference)
-- [Getting Started](./Getting-Started)
+- [Home](Home.md)
+- [Getting Started](Getting-Started.md)
+- [Architecture](Architecture.md)
+- [BPMN Elements](BPMN-Elements.md)
+- [AI Integration](AI-Integration.md)
+- [API Reference](API-Reference.md)
 
-## Español
-- [Inicio](./Home-ES)
-- [Arquitectura](./Architecture-ES)
-- [Elementos BPMN](./BPMN-Elements-ES)
-- [Integración de IA](./AI-Integration-ES)
-- [Referencia de API](./API-Reference-ES)
-- [Primeros Pasos](./Getting-Started-ES)
+---
+
+**Más idiomas**
+
+- [Español →](Home-ES.md)
